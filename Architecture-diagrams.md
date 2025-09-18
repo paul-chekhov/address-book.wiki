@@ -1,0 +1,1 @@
+Architecture [diagrams](https://www.figma.com/board/igSmTm25xBLGx4KQhhKY0P/BE-Scheme?node-id=0-1&t=2gx0qIZ9rrvH4CyY-1)
