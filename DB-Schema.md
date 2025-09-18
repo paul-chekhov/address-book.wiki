@@ -4,14 +4,14 @@
 
 ### contacts
 
-Stores information about products, including their processed review summary, pros and cons.
+Stores contacts information
 
 | Column Name  | Data Type      | Constraints          | Description |
 |-----------------------|---------------------|-------------------------|------------------|
-| id          | SERIAL    | PRIMARY KEY   | Unique identifier for each contact. |
-| first_name  | VARCHAR(128) | UNIQUE, NOT NULL    | The first name of the contact. |
-| last_name   | TEXT         | -                   | Last name of the contact. |
-| number      | TEXT[]       | NOT NULL            | Phone number of the contact. |
-| email       | TEXT[]       | -                   | Email of the contact. |
+| id          | SERIAL               | PRIMARY KEY         | Unique identifier for each contact. |
+| first_name  | VARCHAR(128)         | UNIQUE, NOT NULL    | The first name of the contact. |
+| last_name   | VARCHAR(128)         | -                   | Last name of the contact. |
+| number      | CHAR(15)             | NOT NULL            | Phone number of the contact. |
+| email       | VARCHAR(254)         | -                   | Email of the contact. |
 
 
