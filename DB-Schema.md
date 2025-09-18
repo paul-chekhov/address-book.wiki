@@ -2,7 +2,7 @@
  
 ## Tables
 
-### contacts
+### `contacts`
 
 Stores contacts information
 
