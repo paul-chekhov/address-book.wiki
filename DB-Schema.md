@@ -1,6 +1,10 @@
 # DB Schema
+
+This document describes the database table schemas used in the project.
  
 ## Tables
+
+List of tables
 
 ### `contacts`
 
